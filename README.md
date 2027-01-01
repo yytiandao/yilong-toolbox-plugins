@@ -1,0 +1,47 @@
+# 翼龙江湖工具箱 · 插件仓库
+
+本仓库是 **翼龙江湖工具箱** 的功能目录与插件包存放处：
+
+- `catalog.json`：功能目录（宿主 App 拉取）
+- `plugins/*.dex`：各工具插件的动态加载包（DEX，由对应插件模块编译打包）
+
+## 功能目录格式（catalog.json）
+
+```json
+{
+  "schema": 1,
+  "hostVersion": "2.0",
+  "updated": "2027-01-01",
+  "tools": [
+    {
+      "id": "tomato",
+      "name": "番茄混淆还原",
+      "subtitle": "小番茄图片混淆 · 还原 / 混淆双向",
+      "description": "……",
+      "tag": "图片",
+      "emoji": "🍅",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.tomato.TomatoPlugin",
+      "dexUrl": "plugins/tomato.dex",
+      "sizeBytes": 196884,
+      "sha256": "……"
+    }
+  ]
+}
+```
+
+- `dexUrl` 支持相对路径（相对 `catalog.json` 所在目录解析）或绝对 URL / `file://`
+- 宿主下载插件后会校验 `sizeBytes` 与 `sha256`，不一致则拒绝安装
+- 插件入口类实现 `com.tomato.restore.plugin.ToolPlugin`（可选实现 `ShareHandler` 处理外部分享）
+
+## 当前插件
+
+| id | 名称 | 版本 | 说明 |
+|---|---|---|---|
+| `tomato` | 番茄混淆还原 | 1.0.0 | 小番茄图片混淆还原 / 混淆（同一工具顶部切换方向），批量、多选预览、自定义密钥与次数、旋转 180°、PNG/JPG |
+| `gif` | GIF 逐帧播放器 | 1.0.0 | GIF 逐帧播放 / 暂停 / 拖动进度条 / 单帧 PNG 保存 |
+
+## 镜像 / 加速
+
+宿主在 `raw.githubusercontent.com` 访问失败时会自动尝试 `gh-proxy.com` 与 `jsDelivr` 镜像。

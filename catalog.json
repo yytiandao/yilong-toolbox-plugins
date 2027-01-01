@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "hostVersion": "2.0",
+  "updated": "2027-01-01",
+  "tools": [
+    {
+      "id": "tomato",
+      "name": "番茄混淆还原",
+      "subtitle": "小番茄图片混淆 · 还原 / 混淆双向",
+      "description": "还原被小番茄混淆的图片，或把原图混淆成小番茄混淆图（同一工具内顶部切换方向）；支持批量处理、多选预览、自定义密钥与次数、旋转 180°、PNG/JPG 保存。",
+      "tag": "图片",
+      "emoji": "🍅",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.tomato.TomatoPlugin",
+      "dexUrl": "plugins/tomato.dex",
+      "sizeBytes": 196884,
+      "sha256": "9cf5db885a6449f542ea8a687bb69354bc1c4a42f5bf1125f771df30b6a4223d"
+    },
+    {
+      "id": "gif",
+      "name": "GIF 逐帧播放器",
+      "subtitle": "逐帧查看 · 随时暂停 · 单帧保存",
+      "description": "逐帧播放 GIF：自动按原始帧时长播放、随时暂停、上一帧/下一帧、拖动进度条跳帧，并可把任意一帧以无损 PNG 保存到相册。",
+      "tag": "动图",
+      "emoji": "🎞️",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.gif.GifPlugin",
+      "dexUrl": "plugins/gif.dex",
+      "sizeBytes": 108424,
+      "sha256": "2b880b6af2040d907639a6d5ca7c42567b687e976e4a2710d502acc7f764b0a9"
+    }
+  ]
+}

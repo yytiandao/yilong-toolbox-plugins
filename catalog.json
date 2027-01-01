@@ -142,8 +142,8 @@
       "versionName": "1.0.0",
       "entry": "com.yilong.toolbox.plugin.pin.PinPlugin",
       "dexUrl": "plugins/pin.dex",
-      "sizeBytes": 230200,
-      "sha256": "b757e2d9ae3af957debcd45f3fc04a8bf0d31efa23ba61c0d538d72e3db7a0fd"
+      "sizeBytes": 230712,
+      "sha256": "f51833cf2b1f4e20a16127ab809915532a7df0f63fa4e21de467dae3cbf0d270"
     }
   ]
 }

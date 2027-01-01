@@ -66,12 +66,27 @@
       "description": "本地通用媒体播放器（libmpv 内核）：MP4/MKV/AVI/FLV/TS/RMVB/WMV 等容器与 H.264/HEVC/AV1/VP9/RV 等编码，外挂与内嵌字幕（SRT/ASS/SSA/VTT/SMI/PGS/VobSub），HDR 显示（HDR10/HLG 原生输出、HDR10+/杜比视界色调映射），杜比全景声/DTS:X 直通与多声道（5.1/7.1）输出。需要宿主 v2.4 及以上。",
       "tag": "媒体",
       "emoji": "🎬",
-      "version": 2,
-      "versionName": "1.0.1",
+      "version": 3,
+      "versionName": "1.1.0",
       "entry": "com.yilong.toolbox.plugin.player.PlayerPlugin",
       "dexUrl": "plugins/player.dex",
-      "sizeBytes": 295536,
-      "sha256": "09497fa056e2e7c5dc6f434d7d0756590f159ba33312cdc7dd92ea78263688a9",
+      "sizeBytes": 298500,
+      "sha256": "7396cee931ef143aa3e8421b9de76227e0fe743f68b1b938d12be558b9bc9289",
+      "minHostVersion": "2.4"
+    },
+    {
+      "id": "movie",
+      "name": "影片查询",
+      "subtitle": "4K 影视库 · 搜索筛选 · 详情版本 · 推 qB",
+      "description": "自建「4K 影视库」手机端查询工具：多账号登录（账号 + 密码，管理员账号加 6 位动态验证码；普通账号只读且不显示推送按钮）；按电影/剧集/动漫/全部浏览，支持关键词搜索（中文名/原名/IMDb 编号）、多选筛选（分辨率/画质/来源/编码/音轨/平台/字幕/地区/风格/年份/评分/做种/体积）、三列海报墙与分页；影片详情（TMDB/IMDb/豆瓣评分、简介、演职员、剧集季集）；同一影片全部版本列表（免费优先、按画质排序），一键复制磁力、推送到 qBittorrent、打开 4kmonitor 网页；站外搜索（The Pirate Bay / Torrents-CSV / 动漫 RSS 源）；动漫直链可唤起「视频播放器」插件播放（需已安装 player 插件）；插件内独立设置页（默认排序、仅已上映、仅免费、每页数量、退出登录）。需要宿主 v2.4 及以上。",
+      "tag": "媒体",
+      "emoji": "🎥",
+      "version": 4,
+      "versionName": "1.0.3",
+      "entry": "com.yilong.toolbox.plugin.movie.MoviePlugin",
+      "dexUrl": "plugins/movie.dex",
+      "sizeBytes": 452680,
+      "sha256": "85ed858ba7f5b55911fffa0e412a0c8f1cb6fb48aa9fe386bdf70f1824bb5f31",
       "minHostVersion": "2.4"
     },
     {
@@ -89,6 +104,20 @@
       "sha256": "507d4a1cc51d2f79fcf7e43dd074acf523594b65769fce5348e3a38d5b479433"
     },
     {
+      "id": "game2048",
+      "name": "2048",
+      "subtitle": "经典数字合并 · 滑动合成 2048",
+      "description": "经典 2048 数字合并小游戏：4×4 棋盘滑动合并同值瓦片，90% 为 2 / 10% 为 4 随机生成，合成 2048 即胜利可继续挑战，无步可走结束；支持撤销/重做（最多 200 步）、3×3–6×6 棋盘、三档主题与动画、暂停、单步提示、可选方向键与物理键盘、步数/计时/每尺寸最高分与自动存档续玩。纯 DEX 插件、离线、无权限。",
+      "tag": "益智",
+      "emoji": "🔢",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.yilong.toolbox.plugin.game2048.Game2048Plugin",
+      "dexUrl": "plugins/game2048.dex",
+      "sizeBytes": 249868,
+      "sha256": "36205f0cf1cb1b993161fdf82c87ccb4e0e2990f423cdd483fb6b52712fbfacd"
+    },
+    {
       "id": "minesweeper",
       "name": "扫雷",
       "subtitle": "经典扫雷 · 首点安全 · 长按插旗",
@@ -101,6 +130,20 @@
       "dexUrl": "plugins/minesweeper.dex",
       "sizeBytes": 139768,
       "sha256": "b51867f379997effda7cd934837f0e0abf26f777deb8224f97a87bd727b2a01b"
+    },
+    {
+      "id": "pin",
+      "name": "见缝插针",
+      "subtitle": "旋转圆盘 · 戳针入盘 · 避针不碰",
+      "description": "经典见缝插针小游戏：点底部「点击发射」按钮发针，插入旋转圆盘的空隙并避开已插的针；60 个确定性关卡，第 5 关起变向、第 8 关起变速，预置灰针障碍；圆盘 6 套皮肤（经典/地球/月球/火星/篮球/足球）在设置面板切换；暂停、胜负、60 关关卡列表、玩法说明与最佳用时/进度存档续玩。纯 DEX 插件、离线、无权限。",
+      "tag": "益智",
+      "emoji": "📌",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.yilong.toolbox.plugin.pin.PinPlugin",
+      "dexUrl": "plugins/pin.dex",
+      "sizeBytes": 230200,
+      "sha256": "b757e2d9ae3af957debcd45f3fc04a8bf0d31efa23ba61c0d538d72e3db7a0fd"
     }
   ]
 }

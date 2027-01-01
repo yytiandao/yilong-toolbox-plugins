@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "hostVersion": "2.0",
+  "hostVersion": "2.2",
   "updated": "2027-01-01",
   "tools": [
     {
@@ -30,6 +30,20 @@
       "dexUrl": "plugins/gif.dex",
       "sizeBytes": 108424,
       "sha256": "2b880b6af2040d907639a6d5ca7c42567b687e976e4a2710d502acc7f764b0a9"
+    },
+    {
+      "id": "qr",
+      "name": "二维码生成解码",
+      "subtitle": "生成二维码 · 图片识别二维码",
+      "description": "把文本 / 网址生成二维码（可保存到相册），或选择图片识别其中的二维码并一键复制结果；支持反色二维码，ZXing 随插件打包。",
+      "tag": "工具",
+      "emoji": "🔳",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.qr.QrPlugin",
+      "dexUrl": "plugins/qr.dex",
+      "sizeBytes": 555672,
+      "sha256": "3d28a5968ced628cc2ca07348c3874e472ef0bdee94abfdf0b79d219d774b560"
     }
   ]
 }

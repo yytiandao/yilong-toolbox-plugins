@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "hostVersion": "2.3",
+  "hostVersion": "2.4",
   "updated": "2027-01-01",
   "tools": [
     {
@@ -60,6 +60,21 @@
       "sha256": "4e5e0d501e8ffad0ea9597e6cb759b2f178ea17776429931bdc9719d13fd3cc8"
     },
     {
+      "id": "player",
+      "name": "视频播放器",
+      "subtitle": "本地全格式 · HDR 显示 · 杜比全景声 · 多声道 · 字幕",
+      "description": "本地通用媒体播放器（libmpv 内核）：MP4/MKV/AVI/FLV/TS/RMVB/WMV 等容器与 H.264/HEVC/AV1/VP9/RV 等编码，外挂与内嵌字幕（SRT/ASS/SSA/VTT/SMI/PGS/VobSub），HDR 显示（HDR10/HLG 原生输出、HDR10+/杜比视界色调映射），杜比全景声/DTS:X 直通与多声道（5.1/7.1）输出。需要宿主 v2.4 及以上。",
+      "tag": "媒体",
+      "emoji": "🎬",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.player.PlayerPlugin",
+      "dexUrl": "plugins/player.dex",
+      "sizeBytes": 289748,
+      "sha256": "5aa0c9e481a67b3d62618def988a06239f62eead4238afe2f2a7adc086b1eda1",
+      "minHostVersion": "2.4"
+    },
+    {
       "id": "sudoku",
       "name": "数独",
       "subtitle": "经典 9×9 数独 · 随机出题 · 唯一解校验",
@@ -70,8 +85,22 @@
       "versionName": "1.0.0",
       "entry": "com.tomato.restore.plugin.sudoku.SudokuPlugin",
       "dexUrl": "plugins/sudoku.dex",
-      "sizeBytes": 89192,
-      "sha256": "5e34f356d10f940917fb5ec85311bb9e01f4d81159ec9088ff4e2fc3f8de806a"
+      "sizeBytes": 131932,
+      "sha256": "61ebd95f99e94deaf046ae83bfe9565c2fc4e891f5d19262af9ea08e69b3d87a"
+    },
+    {
+      "id": "minesweeper",
+      "name": "扫雷",
+      "subtitle": "经典扫雷 · 首点安全 · 长按插旗",
+      "description": "经典扫雷：初级/中级/高级/自定义难度，首点安全、自动洪水展开、长按插旗与问号、点击数字快速展开（chord），自动计时、最佳成绩与进度存档。",
+      "tag": "益智",
+      "emoji": "💣",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.minesweeper.MinesweeperPlugin",
+      "dexUrl": "plugins/minesweeper.dex",
+      "sizeBytes": 119836,
+      "sha256": "1c77bb1d4baa6ac4f89bcc464a88b638c6c8df871f1fd1877e8e6de9e3a2a51c"
     }
   ]
 }

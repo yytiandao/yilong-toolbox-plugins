@@ -78,15 +78,15 @@
       "id": "sudoku",
       "name": "数独",
       "subtitle": "经典 9×9 数独 · 随机出题 · 唯一解校验",
-      "description": "经典 9×9 数独：随机生成保证唯一解的题目，四档难度（简单/中等/困难/专家），支持铅笔备注、撤销/重做、擦除、提示、一键校验、错误计数与计时。",
+      "description": "经典 9×9 数独：随机生成保证唯一解的题目，四档难度（简单/中等/困难/专家）；移动端交互——先选格再按数字、长按数字键临时备注、数字剩余计数、备注模式、擦除模式、撤销/重做、提示、校验、暂停遮罩、显示答案。",
       "tag": "益智",
       "emoji": "🧩",
-      "version": 1,
-      "versionName": "1.0.0",
+      "version": 2,
+      "versionName": "1.1.0",
       "entry": "com.tomato.restore.plugin.sudoku.SudokuPlugin",
       "dexUrl": "plugins/sudoku.dex",
-      "sizeBytes": 131932,
-      "sha256": "61ebd95f99e94deaf046ae83bfe9565c2fc4e891f5d19262af9ea08e69b3d87a"
+      "sizeBytes": 134652,
+      "sha256": "4f3bee54781d616660a55e902ed298db39bb7ed67b951babdb3e4fd40fdd4a01"
     },
     {
       "id": "minesweeper",

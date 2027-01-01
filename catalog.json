@@ -70,8 +70,8 @@
       "versionName": "1.0.0",
       "entry": "com.yilong.toolbox.plugin.player.PlayerPlugin",
       "dexUrl": "plugins/player.dex",
-      "sizeBytes": 290608,
-      "sha256": "b9a996da5fed331d35858b1d299d8d2b4e4052de3d9a6e3c3141b5ebf687aa17",
+      "sizeBytes": 291228,
+      "sha256": "a447f99f9ad959fa379023729f291c2176648253bfbed7f0b05e02b224ea3a63",
       "minHostVersion": "2.4"
     },
     {

@@ -114,8 +114,8 @@
       "versionName": "1.0.1",
       "entry": "com.yilong.toolbox.plugin.game2048.Game2048Plugin",
       "dexUrl": "plugins/game2048.dex",
-      "sizeBytes": 249860,
-      "sha256": "14d54c44acbeea3664b45e73895d5de668a3d5b9d7104e7518bbe5361140ea32"
+      "sizeBytes": 249876,
+      "sha256": "a764f67602811e0dff3137ba3078b7665ab1082e78ec50b373567bdcb6edd82c"
     },
     {
       "id": "minesweeper",

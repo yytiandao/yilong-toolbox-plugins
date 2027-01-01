@@ -58,6 +58,20 @@
       "dexUrl": "plugins/qrtransfer.dex",
       "sizeBytes": 647596,
       "sha256": "4e5e0d501e8ffad0ea9597e6cb759b2f178ea17776429931bdc9719d13fd3cc8"
+    },
+    {
+      "id": "sudoku",
+      "name": "数独",
+      "subtitle": "经典 9×9 数独 · 随机出题 · 唯一解校验",
+      "description": "经典 9×9 数独：随机生成保证唯一解的题目，四档难度（简单/中等/困难/专家），支持铅笔备注、撤销/重做、擦除、提示、一键校验、错误计数与计时。",
+      "tag": "益智",
+      "emoji": "🧩",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.sudoku.SudokuPlugin",
+      "dexUrl": "plugins/sudoku.dex",
+      "sizeBytes": 89192,
+      "sha256": "5e34f356d10f940917fb5ec85311bb9e01f4d81159ec9088ff4e2fc3f8de806a"
     }
   ]
 }

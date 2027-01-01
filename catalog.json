@@ -12,10 +12,10 @@
       "emoji": "🍅",
       "version": 1,
       "versionName": "1.0.0",
-      "entry": "com.tomato.restore.plugin.tomato.TomatoPlugin",
+      "entry": "com.yilong.toolbox.plugin.tomato.TomatoPlugin",
       "dexUrl": "plugins/tomato.dex",
-      "sizeBytes": 196884,
-      "sha256": "9cf5db885a6449f542ea8a687bb69354bc1c4a42f5bf1125f771df30b6a4223d"
+      "sizeBytes": 196888,
+      "sha256": "3a4eed762ab50da7cdcf83eb7aa5f5a3b8bd915506eb198e4ac2a181d72705b6"
     },
     {
       "id": "gif",
@@ -26,38 +26,38 @@
       "emoji": "🎞️",
       "version": 1,
       "versionName": "1.0.0",
-      "entry": "com.tomato.restore.plugin.gif.GifPlugin",
+      "entry": "com.yilong.toolbox.plugin.gif.GifPlugin",
       "dexUrl": "plugins/gif.dex",
       "sizeBytes": 108424,
-      "sha256": "2b880b6af2040d907639a6d5ca7c42567b687e976e4a2710d502acc7f764b0a9"
+      "sha256": "c18db9864c6bf878818c4f43305b7f488dae9d42b330b98fcd186576bfe0e4c8"
     },
     {
       "id": "qr",
       "name": "二维码生成解码",
       "subtitle": "生成二维码 · 摄像头扫码 / 图片识别",
-      "description": "把文本 / 网址生成二维码（可保存到相册）；解码支持摄像头实时扫码（CameraX + ZXing）或从相册选图识别，结果一键复制；支持反色二维码，ZXing 随插件打包。",
+      "description": "把文本 / 网址生成二维码（可保存到相册）；解码支持摄像头实时扫码（CameraX + ZXing）或从相册选图识别，结果一键复制；支持反色二维码，ZXing 随插件打包。v1.2.0 起界面按移动端规范适配（安全区/输入法避让/大字号/触摸目标/二维码尺寸自适应）。",
       "tag": "工具",
       "emoji": "🔳",
-      "version": 2,
-      "versionName": "1.1.0",
-      "entry": "com.tomato.restore.plugin.qr.QrPlugin",
+      "version": 3,
+      "versionName": "1.2.0",
+      "entry": "com.yilong.toolbox.plugin.qr.QrPlugin",
       "dexUrl": "plugins/qr.dex",
-      "sizeBytes": 600212,
-      "sha256": "dc847f67e49b85f1f0a1b617adeec6a4da0ea46145ce8ef0cc777c83fb5e7448"
+      "sizeBytes": 613828,
+      "sha256": "42365005098073c1c20f38b569b6a631e51103453815a5b2e26b1b268a0e3569"
     },
     {
       "id": "qrtransfer",
       "name": "二维码传输",
       "subtitle": "多帧二维码传文本 / 文件",
-      "description": "把文本或文件（≤1MB）编码成多张二维码循环播放，另一台设备用摄像头扫描即可还原原始数据或文件；分块 + 帧序号 + 循环重播 + CRC32 校验，漏帧可等下一轮补收，文件可保存到下载目录。",
+      "description": "把文本或文件（≤1MB）编码成多张二维码循环播放，另一台设备用摄像头扫描即可还原原始数据或文件；分块 + 帧序号 + 循环重播 + CRC32 校验，漏帧可等下一轮补收，文件可保存到下载目录。v1.1.0 起界面按移动端规范适配（安全区/输入法避让/大字号/触摸目标/二维码尺寸自适应/接收全屏取景）。",
       "tag": "传输",
       "emoji": "📡",
-      "version": 1,
-      "versionName": "1.0.0",
-      "entry": "com.tomato.restore.plugin.qrtransfer.QrTransferPlugin",
+      "version": 2,
+      "versionName": "1.1.0",
+      "entry": "com.yilong.toolbox.plugin.qrtransfer.QrTransferPlugin",
       "dexUrl": "plugins/qrtransfer.dex",
-      "sizeBytes": 647596,
-      "sha256": "4e5e0d501e8ffad0ea9597e6cb759b2f178ea17776429931bdc9719d13fd3cc8"
+      "sizeBytes": 674268,
+      "sha256": "90d8ad17a790e5e3ab650ce75d07d05625b032e52e8117a3b6101f28f17b973b"
     },
     {
       "id": "player",
@@ -68,10 +68,10 @@
       "emoji": "🎬",
       "version": 1,
       "versionName": "1.0.0",
-      "entry": "com.tomato.restore.plugin.player.PlayerPlugin",
+      "entry": "com.yilong.toolbox.plugin.player.PlayerPlugin",
       "dexUrl": "plugins/player.dex",
-      "sizeBytes": 289748,
-      "sha256": "5aa0c9e481a67b3d62618def988a06239f62eead4238afe2f2a7adc086b1eda1",
+      "sizeBytes": 288004,
+      "sha256": "c1d3420f46b01363a8b6ffb19b985a67a4ccf3c3c7af8100898b56efcef25af4",
       "minHostVersion": "2.4"
     },
     {
@@ -83,10 +83,10 @@
       "emoji": "🧩",
       "version": 2,
       "versionName": "1.1.0",
-      "entry": "com.tomato.restore.plugin.sudoku.SudokuPlugin",
+      "entry": "com.yilong.toolbox.plugin.sudoku.SudokuPlugin",
       "dexUrl": "plugins/sudoku.dex",
-      "sizeBytes": 134652,
-      "sha256": "4f3bee54781d616660a55e902ed298db39bb7ed67b951babdb3e4fd40fdd4a01"
+      "sizeBytes": 134084,
+      "sha256": "08d4d47a08046115d8b74ea5ee3676fbd7ef23fa21ae9080afae0379de3985c0"
     },
     {
       "id": "minesweeper",
@@ -97,10 +97,10 @@
       "emoji": "💣",
       "version": 1,
       "versionName": "1.0.0",
-      "entry": "com.tomato.restore.plugin.minesweeper.MinesweeperPlugin",
+      "entry": "com.yilong.toolbox.plugin.minesweeper.MinesweeperPlugin",
       "dexUrl": "plugins/minesweeper.dex",
-      "sizeBytes": 119836,
-      "sha256": "1c77bb1d4baa6ac4f89bcc464a88b638c6c8df871f1fd1877e8e6de9e3a2a51c"
+      "sizeBytes": 119388,
+      "sha256": "1108d3d057112843c081ce983ed413c65ceeb76c504f79e852840a64cc85786a"
     }
   ]
 }

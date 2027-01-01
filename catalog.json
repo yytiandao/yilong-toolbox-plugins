@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "hostVersion": "2.2",
+  "hostVersion": "2.3",
   "updated": "2027-01-01",
   "tools": [
     {
@@ -44,6 +44,20 @@
       "dexUrl": "plugins/qr.dex",
       "sizeBytes": 600212,
       "sha256": "dc847f67e49b85f1f0a1b617adeec6a4da0ea46145ce8ef0cc777c83fb5e7448"
+    },
+    {
+      "id": "qrtransfer",
+      "name": "二维码传输",
+      "subtitle": "多帧二维码传文本 / 文件",
+      "description": "把文本或文件（≤1MB）编码成多张二维码循环播放，另一台设备用摄像头扫描即可还原原始数据或文件；分块 + 帧序号 + 循环重播 + CRC32 校验，漏帧可等下一轮补收，文件可保存到下载目录。",
+      "tag": "传输",
+      "emoji": "📡",
+      "version": 1,
+      "versionName": "1.0.0",
+      "entry": "com.tomato.restore.plugin.qrtransfer.QrTransferPlugin",
+      "dexUrl": "plugins/qrtransfer.dex",
+      "sizeBytes": 647596,
+      "sha256": "4e5e0d501e8ffad0ea9597e6cb759b2f178ea17776429931bdc9719d13fd3cc8"
     }
   ]
 }

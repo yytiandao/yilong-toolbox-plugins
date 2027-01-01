@@ -110,12 +110,12 @@
       "description": "经典 2048 数字合并小游戏：4×4 棋盘滑动合并同值瓦片，90% 为 2 / 10% 为 4 随机生成，合成 2048 即胜利可继续挑战，无步可走结束；支持撤销/重做（最多 200 步）、3×3–6×6 棋盘、三档主题与动画、暂停、单步提示、可选方向键与物理键盘、步数/计时/每尺寸最高分与自动存档续玩。纯 DEX 插件、离线、无权限。",
       "tag": "益智",
       "emoji": "🔢",
-      "version": 1,
-      "versionName": "1.0.0",
+      "version": 2,
+      "versionName": "1.0.1",
       "entry": "com.yilong.toolbox.plugin.game2048.Game2048Plugin",
       "dexUrl": "plugins/game2048.dex",
-      "sizeBytes": 249868,
-      "sha256": "36205f0cf1cb1b993161fdf82c87ccb4e0e2990f423cdd483fb6b52712fbfacd"
+      "sizeBytes": 249860,
+      "sha256": "14d54c44acbeea3664b45e73895d5de668a3d5b9d7104e7518bbe5361140ea32"
     },
     {
       "id": "minesweeper",

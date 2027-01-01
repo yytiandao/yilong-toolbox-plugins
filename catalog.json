@@ -34,16 +34,16 @@
     {
       "id": "qr",
       "name": "二维码生成解码",
-      "subtitle": "生成二维码 · 图片识别二维码",
-      "description": "把文本 / 网址生成二维码（可保存到相册），或选择图片识别其中的二维码并一键复制结果；支持反色二维码，ZXing 随插件打包。",
+      "subtitle": "生成二维码 · 摄像头扫码 / 图片识别",
+      "description": "把文本 / 网址生成二维码（可保存到相册）；解码支持摄像头实时扫码（CameraX + ZXing）或从相册选图识别，结果一键复制；支持反色二维码，ZXing 随插件打包。",
       "tag": "工具",
       "emoji": "🔳",
-      "version": 1,
-      "versionName": "1.0.0",
+      "version": 2,
+      "versionName": "1.1.0",
       "entry": "com.tomato.restore.plugin.qr.QrPlugin",
       "dexUrl": "plugins/qr.dex",
-      "sizeBytes": 555672,
-      "sha256": "3d28a5968ced628cc2ca07348c3874e472ef0bdee94abfdf0b79d219d774b560"
+      "sizeBytes": 600212,
+      "sha256": "dc847f67e49b85f1f0a1b617adeec6a4da0ea46145ce8ef0cc777c83fb5e7448"
     }
   ]
 }

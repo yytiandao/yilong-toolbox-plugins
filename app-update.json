@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "latestVersionCode": 13,
+  "latestVersionName": "2.8",
+  "apkUrl": "app/yilong-toolbox-v2.8.apk",
+  "sizeBytes": 60098820,
+  "sha256": "b8d1df13981d8d0e3e7c7ce0372f6ee820fe429cf25b086b3cc63a9bab34f60c",
+  "notes": "v2.8：插件备份与恢复——设置页可把已安装插件备份到公共文件夹（.zip），卸载重装宿主后首页「从备份恢复插件」一键恢复；兼容旧版（v1.x–v2.3）导出的插件压缩包（旧插件 DEX 自动适配，可导入后从功能目录更新）；插件加载/卸载/更新行为不变。",
+  "published": "2027-01-02"
+}
